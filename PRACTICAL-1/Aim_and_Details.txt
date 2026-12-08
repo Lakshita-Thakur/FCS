@@ -4,4 +4,4 @@ Aim
 Install and configure Linux in a virtual machine, use GCC to compile and run programs, and automate builds with make.
 
 Details
-See Practical_1.html for the procedures, commands, code examples and results transcribed from the supplied practical PDF.
+See Practical_1.txt for the procedures, commands, code examples and results transcribed from the supplied practical PDF.
