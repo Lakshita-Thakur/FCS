@@ -4,4 +4,4 @@ Aim
 Inspect memory with Linux tools and demonstrate dynamic allocation using malloc() and related system calls.
 
 Details
-See Practical_6.html for the procedures, commands, code examples and results transcribed from the supplied practical PDF.
+See Practical_6.txt for the procedures, commands, code examples and results transcribed from the supplied practical PDF.
