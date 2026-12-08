@@ -4,4 +4,4 @@ Aim
 Use cd, pwd, mkdir and rmdir to navigate and manage directories.
 
 Details
-See Practical_3.html for the procedures, commands, code examples and results transcribed from the supplied practical PDF.
+See Practical_3.txt for the procedures, commands, code examples and results transcribed from the supplied practical PDF.
