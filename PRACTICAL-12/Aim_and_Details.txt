@@ -4,4 +4,4 @@ Aim
 Understand virtualization by creating and using a virtual machine.
 
 Details
-See Practical_12.html for the procedures, commands, code examples and results transcribed from the supplied practical PDF.
+See Practical_12.txt for the procedures, commands, code examples and results transcribed from the supplied practical PDF.
